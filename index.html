@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shadow updates</title>
+<style>
+  :root {
+    --bg: #000000;
+    --fg: #ffffff;
+    --muted: #8a8a8a;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 36rem; width: 100%; }
+  h1 {
+    font-size: clamp(2.5rem, 9vw, 4.5rem);
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    line-height: 1;
+    margin: 0 0 1.5rem;
+  }
+  p {
+    font-size: 1.125rem;
+    line-height: 1.6;
+    color: var(--muted);
+    margin: 0;
+  }
+  a {
+    color: var(--fg);
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+    text-decoration-thickness: 1px;
+  }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible { outline: 2px solid var(--fg); outline-offset: 4px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Shadow updates</h1>
+  <p>The main site is <a href="https://getshadow.lol">https://getshadow.lol</a></p>
+</main>
+</body>
+</html>
